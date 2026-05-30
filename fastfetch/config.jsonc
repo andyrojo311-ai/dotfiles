@@ -1,0 +1,20 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/spacer.txt",
+    "width": 35,
+    "height": 12
+  },
+  "modules": [
+    "os",
+    "kernel",
+    "wm",
+    "terminal",
+    "gpu",
+    "memory",
+    "disk",
+    "break",
+    "colors"
+  ]
+}

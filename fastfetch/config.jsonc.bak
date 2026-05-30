@@ -1,0 +1,33 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+  "type": "file",
+  "source": "~/.config/fastfetch/arch_logo.txt",
+  "width": 30,
+  "height": 15
+},
+  "display": {
+    "color": {
+      "keys": "38;2;255;250;245",
+      "title": "38;2;255;250;245",
+      "separator": "38;2;150;140;135",
+      "output": "38;2;180;175;170"
+    },
+    "separator": " "
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "kernel",
+    "wm",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+    "break",
+    "colors"
+  ]
+}
+

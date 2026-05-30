@@ -1,0 +1,66 @@
+configuration {
+    show-icons: false;
+    font: "JetBrains Mono 11";
+}
+
+@theme "default"
+
+* {
+    background-color: transparent;
+    text-color:       #d4c9a8;
+}
+
+window {
+    background-color: #1a1a1a;
+    opacity:          0.92;
+    width:            580px;
+    padding:          50px 70px;
+}
+
+mainbox {
+    spacing:          12px;
+}
+
+inputbar {
+    padding:          0px 0px 14px 0px;
+    border:           0px 0px 1px 0px;
+    border-color:     #3a3830;
+    spacing:          6px;
+    children:         [prompt, entry];
+}
+
+prompt {
+    text-color: #d4c9a8;
+}
+
+entry {
+    text-color:        #d4c9a8;
+    placeholder:       "";
+    placeholder-color: #6b6554;
+}
+
+listview {
+    spacing:   2px;
+    lines:     6;
+    columns:   1;
+    scrollbar: false;
+}
+
+element {
+    padding:    5px 0px;
+    text-color: #7a7260;
+}
+
+element selected {
+    background-color: #2a2820;
+    text-color:       #d4c9a8;
+}
+
+element-text {
+    text-color: inherit;
+    highlight:  bold #d4c9a8;
+}
+
+element-icon {
+    size: 0;
+}

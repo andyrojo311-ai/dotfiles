@@ -1,0 +1,7 @@
+configuration {
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    font: "JetBrains Mono 12";
+}
+
+@theme "~/.config/rofi/theme.rasi"

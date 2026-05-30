@@ -1,0 +1,38 @@
+* {
+    bg: #111111ee;
+    fg: #dddddd;
+    select-bg: #333333;
+    select-fg: #ffffff;
+    border-color: #dddddd;
+}
+
+window {
+    background-color: @bg;
+    border: 2px;
+    border-color: @border-color;
+    border-radius: 10px;
+    width: 500px;
+}
+
+inputbar {
+    background-color: @bg;
+    text-color: @fg;
+    padding: 10px;
+}
+
+listview {
+    background-color: @bg;
+    padding: 8px;
+}
+
+element {
+    background-color: transparent;
+    text-color: @fg;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+element selected {
+    background-color: @select-bg;
+    text-color: @select-fg;
+}
